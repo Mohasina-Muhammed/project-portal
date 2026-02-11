@@ -90,6 +90,11 @@ Debugging JWT, Multer, Axios, and MongoDB integration issues
 
 Designing data models for project-document relationships
 
+screenshots:
+![Login Page](screenshots/login.png)
+![Dashboard](screenshots/dashboard.png)
+![Projects](screenshots/projects.png)
+
 Future Improvements:
 
 Admin review & approval system
@@ -101,6 +106,9 @@ Role-based access control middleware
 Project deletion with file cleanup
 
 Toast notifications and loading states
+
+repo link:
+[project portal](https://github.com/Mohasina-Muhammed/mern-project-portal)
 
 Author:
 
